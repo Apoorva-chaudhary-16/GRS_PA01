@@ -1,5 +1,5 @@
 Assignment 2: Process vs Thread Performance Analysis
-Student Name: [Your Name] Roll Number: MT25016 System Configuration: 18 CPU Cores
+Student Name: Apoorva Chaudhary Roll Number: MT25016 System Configuration: 18 CPU Cores
 
 (a) Analysis and Plots
 Part C: System Measurements (2 Workers)
